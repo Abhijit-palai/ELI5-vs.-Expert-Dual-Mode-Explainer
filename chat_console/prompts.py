@@ -1,6 +1,3 @@
-from langchain_core.prompts import ChatPromptTemplate , MessagesPlaceholder
-
-
 from langchain_core.prompts import ChatPromptTemplate, MessagesPlaceholder
 
 eli5_prompt = ChatPromptTemplate.from_messages([
